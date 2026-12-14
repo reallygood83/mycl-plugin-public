@@ -1,6 +1,6 @@
 # 마이클 문서 플러그인
 
-> 피클·Meta Muse처럼 플러그인을 설치할 수 없는 에이전트에서는 [마이클 에이전트 키트](https://github.com/reallygood83/mycl-agent-kit)를 쓰세요. 「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md」
+> 피클·Meta Muse처럼 플러그인을 설치할 수 없는 에이전트에서는 [마이클 에이전트 키트](https://github.com/reallygood83/mycl-agent-kit)를 쓰세요. 「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/START.txt」
 
 **만든 사람 · 배움의 달인** — [X (@reallygood83)](https://x.com/reallygood83) · [Threads (@learning.masters)](https://www.threads.com/@learning.masters) · [YouTube (배움의 달인)](https://www.youtube.com/@%EB%B0%B0%EC%9B%80%EC%9D%98%EB%8B%AC%EC%9D%B8-p5v)
 
